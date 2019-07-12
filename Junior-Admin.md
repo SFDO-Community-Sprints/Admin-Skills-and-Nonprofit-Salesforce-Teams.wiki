@@ -8,13 +8,28 @@ Our Salesforce instance originally launched in [year], was refreshed in (years) 
 
 ## Overview of the role
 
-The Junior Salesforce Administrator reports to [xxx].  
+The Junior Salesforce Administrator reports to [xxx] as part of the [xxx] team.  You are responsible for supporting and maintaining Salesforce setup and business processes.
+
+self-motivated, thrive in fast-paced environments, and would like to be part of a team that is building a great company, 
+Responsibilities
+
+Manage sales tracking tools and report on important information
+Assist with Salesforce reporting and management
+Support Sales & Marketing requests
+
 
 ## Responsibilities
-
+new users
+understand security - assign permissions
+implement field changes
+build reports
 
 ## Qualifications
-
+detail
+collaborative
+listening
+Analytical, multitasking, prioritization skills
+High technical skills, Independent, Fast learner
 
 ## Compensation
 
