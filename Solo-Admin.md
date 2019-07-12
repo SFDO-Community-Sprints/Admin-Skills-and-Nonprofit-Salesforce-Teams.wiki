@@ -6,7 +6,7 @@ The mission of our organization is …. Our Salesforce instance originally launc
 
 ## Overview of the role
 
-The Salesforce Administrator reports to [xxx].  Day in and day out, you are creating Salesforce enhancements, answering staff questions, managing relationships with support agents/techs/consultants, and overall maintaining and fixing database problems as they emerge.   You are the backbone of our system, and we rely on you to implement best practices, provide rigorous staff training, and keep all of our apps up to date.  A normal day could include meeting with the development team, producing reports, answering user questions via Chatter, tuning into a third-party app’s release webinar, and fine tuning automation in the Sandbox.
+The Salesforce Administrator reports to [xxx].  Day in and day out, you are creating Salesforce enhancements, answering staff questions, managing relationships with support agents/techs/consultants, and overall maintaining and fixing database problems as they emerge.   You are the backbone of our system, and we rely on you to implement best practices, provide rigorous staff training, and keep all of our apps up to date.  A normal day could include meeting with the [commitees/teams], producing reports, answering user questions via Chatter, tuning into a third-party app’s release webinar, and fine tuning automation in the Sandbox.
 
 ## Responsibilities
 
