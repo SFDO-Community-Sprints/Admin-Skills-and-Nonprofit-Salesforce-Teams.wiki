@@ -19,7 +19,7 @@ The Salesforce Administrator reports to [xxx].  Day in and day out, you are crea
 * Deliver high quality, targeted, and empowering Salesforce trainings (in person, webinar, and 1-1 capacity building)
 * Use KPIs to build reports, dashboards, and analyses as needed
 * Manage ambitious Salesforce roadmap, ensuring that platform decisions align with organization priorities
-* Look out for process inefficiencies or new solutions that could help the Black Panthers achieve our mission
+* Look out for process inefficiencies or new solutions that could help the org achieve our mission
 * Ensure data quality (deduping, data integrity, scrubbing data as needed)
 
 ## Qualifications
@@ -37,4 +37,4 @@ Pay commensurate with experience, starting at $55,000.
 
 ## How to apply
 
-Email resume, cover letter, and outline of an end user training to jobs@blackpanthers.org 
+Email resume, cover letter, and outline of an end user training to jobs@...org
