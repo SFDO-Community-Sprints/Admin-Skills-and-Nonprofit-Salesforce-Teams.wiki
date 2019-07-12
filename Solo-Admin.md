@@ -10,26 +10,26 @@ The Salesforce Administrator reports to [xxx].  Day in and day out, you are crea
 
 ## Responsibilities
 
-●	Configure Salesforce with declarative tools, including designing Lightning apps and pages, process automation, and custom reporting
-●	Provide patient, consistent, friendly, day-to-day support for staff
-●	Manage relationships with consulting partner(s), support/help desk for third party apps, etc
-●	Stay up to date on Salesforce and third-party app release cycles
-●	Maintain Sandbox test environment and thoroughly test solutions
-●	Write documentation on Salesforce feature sets for diverse audiences
-●	Deliver high quality, targeted, and empowering Salesforce trainings (in person, webinar, and 1-1 capacity building)
-●	Use KPIs to build reports, dashboards, and analyses as needed
-●	Manage ambitious Salesforce roadmap, ensuring that platform decisions align with organization priorities
-●	Look out for process inefficiencies or new solutions that could help the Black Panthers achieve our mission
-●	Ensure data quality (deduping, data integrity, scrubbing data as needed)
+* Configure Salesforce with declarative tools, including designing Lightning apps and pages, process automation, and custom reporting
+* Provide patient, consistent, friendly, day-to-day support for staff
+* Manage relationships with consulting partner(s), support/help desk for third party apps, etc
+* Stay up to date on Salesforce and third-party app release cycles
+* Maintain Sandbox test environment and thoroughly test solutions
+* Write documentation on Salesforce feature sets for diverse audiences
+* Deliver high quality, targeted, and empowering Salesforce trainings (in person, webinar, and 1-1 capacity building)
+* Use KPIs to build reports, dashboards, and analyses as needed
+* Manage ambitious Salesforce roadmap, ensuring that platform decisions align with organization priorities
+* Look out for process inefficiencies or new solutions that could help the Black Panthers achieve our mission
+* Ensure data quality (deduping, data integrity, scrubbing data as needed)
 
 ## Qualifications
 
-●	Trailhead Business Administrator Superbadge required
-●	Salesforce Administrator, Advanced Administrator or Platform App Builder Certifications (a plus)
-●	Demonstrated creative problem solving ability
-●	Ability to describe technical processes to a non-technical audience
-●	Passion for systems and learning
-●	Comfort with uploads, downloads, VLOOKUPs, and manipulating spreadsheet data
+* Trailhead Business Administrator Superbadge required
+* Salesforce Administrator, Advanced Administrator or Platform App Builder Certifications (a plus)
+* Demonstrated creative problem solving ability
+* Ability to describe technical processes to a non-technical audience
+* Passion for systems and learning
+* Comfort with uploads, downloads, VLOOKUPs, and manipulating spreadsheet data
 
 ## Compensation
 
