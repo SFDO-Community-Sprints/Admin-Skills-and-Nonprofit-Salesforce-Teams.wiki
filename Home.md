@@ -5,3 +5,7 @@ Job Description Template: [Job Description Template](Job-Description-Template)
 Salesforce Junior Administrator: [Junior Administrator](Junior-Admin)
 
 Salesforce Business Analyst: [Salesforce Business Analyst](Salesforce-Business-Analyst)
+
+Salesforce Product Owner: [Salesforce Product Owner](Salesforce-Product-Owner)
+
+Salesforce Solo Admin: [Salesforce Solo Admin](Solo-Admin)
